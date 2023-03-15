@@ -25,6 +25,7 @@ In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesig
 
 
 **Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
+
 In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is T.
 
 

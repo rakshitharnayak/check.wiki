@@ -17,7 +17,8 @@ In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesig
 
 **Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) from [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) is as follows**
 
-![T JK COMBTRUTH TABLE drawio](https://user-images.githubusercontent.com/73732585/225274701-381de149-9cc5-4c0a-b013-0c811ca9e565.png)
+![T COMB JKTRUTH TABLE drawio](https://user-images.githubusercontent.com/73732585/225275749-e8967597-a396-49f4-a87e-05604b5ecb80.png)
+
 
 
 

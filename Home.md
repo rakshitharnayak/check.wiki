@@ -37,5 +37,18 @@ Now, K-Map for K:
 ![image](https://user-images.githubusercontent.com/73732585/225206159-b5cd4b2b-9811-40e8-b0fc-7effbabf8228.png)
 
 
+Therefore, the expression for K would be
+
+K = R
+
+
+Step 5: Draw the circuit for implementing SR flip-flop from JK flip-flop
+For this, connect the J input of the given [flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) (JK flip-flop) to S as obtained from the expression of J.
+
+And connect the K input of the [JK flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) to R, as obtained from the expression of K.
+
+Therefore, the circuit would be:
+
+![image](https://user-images.githubusercontent.com/73732585/225206367-6b5a11e7-d42b-4b16-a121-78726c0ab76a.png)
 
 

@@ -29,7 +29,8 @@ Therefore, write the Boolean expressions for S AND R from the conversion table u
 
 K-Map for S:
 
-![image](https://user-images.githubusercontent.com/73732585/225343516-9cbd11c2-efcf-4d5f-a0e0-553215cc42a0.png)
+![S K MAP  drawio](https://user-images.githubusercontent.com/73732585/225346710-efb803c8-3d29-4db6-ba70-8420c3a2a44d.png)
+
 
 Expression for S would be
 

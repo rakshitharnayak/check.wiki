@@ -32,7 +32,7 @@ Therefore, write the Boolean expression for T from the conversion table using K-
 
 K-Map for T:
 
-![image](https://user-images.githubusercontent.com/73732585/225280670-af9ec5ad-75b6-47e4-a8c9-205807f01225.png)
+![image](https://user-images.githubusercontent.com/73732585/225286551-5b9c5deb-1546-48d4-b874-d7c28d6236fa.png)
 
 
 Expression for T would be

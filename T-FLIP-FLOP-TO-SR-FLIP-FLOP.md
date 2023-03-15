@@ -34,6 +34,7 @@ K-Map for T:
 
 ![image](https://user-images.githubusercontent.com/73732585/225280670-af9ec5ad-75b6-47e4-a8c9-205807f01225.png)
 
+
 Expression for T would be
 
 ![image](https://user-images.githubusercontent.com/73732585/225280670-af9ec5ad-75b6-47e4-a8c9-205807f01225.png)
@@ -41,7 +42,9 @@ Expression for T would be
 
 
 **Step 5: Draw the circuit for implementing SR flip-flop from T flip-flop**
+
 For this, connect the input of the [T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#t-flip-flop) to the circuit of the Boolean expression for T.
+
 
 Therefore, the circuit would be:
 

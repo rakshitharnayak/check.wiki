@@ -1,4 +1,4 @@
-Step 1: Write the truth table of the required flip-flop
+**Step 1: Write the truth table of the required flip-flop**
 
 Here the required flip-flop is [SR flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#sr-set-reset-flip-flop)
 
@@ -6,7 +6,7 @@ Here the required flip-flop is [SR flip-flop](https://github.com/muneeb-mbytes/d
 ![ST TRUTH drawio](https://user-images.githubusercontent.com/73732585/225291920-724631e8-9b74-42df-b2c9-61c4690232b5.png)
 
 
-Step 2: Write the excitation table of the given flip-flop
+**Step 2: Write the excitation table of the given flip-flop**
 
 In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop)
 is [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop)
@@ -14,12 +14,14 @@ is [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latch
 ![EXCI D drawio](https://user-images.githubusercontent.com/73732585/225324871-6a3d4739-7b29-440d-af23-033e98a17410.png)
 
 
-Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [SR flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) from [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) is as follows
+**step 3: The conversion table, which is a combination of truth table and excitation table**
+ 
+To implement a [SR flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) from [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) is as follows
 
 ![D TO SR drawio](https://user-images.githubusercontent.com/73732585/225326166-c93a03de-4f5f-4d9b-841d-078ea05c25e5.png)
 
 
-Step 4: Find the Boolean expressions for the inputs of the given flip-flop 
+**Step 4: Find the Boolean expressions for the inputs of the given flip-flop **
 
 In this case, the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is D.
 
@@ -35,7 +37,7 @@ Expression for D would be
 
 
 
-Step 5: Draw the circuit for implementing SR flip-flop from D flip-flop 
+**Step 5: Draw the circuit for implementing SR flip-flop from D flip-flop **
 
 For this, connect the D input of the [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) to the circuit of the Boolean expression for D.
 

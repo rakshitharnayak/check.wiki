@@ -31,11 +31,14 @@ Therefore, write the Boolean expressions for S AND R from the conversion table u
 K-Map for S:
 
 ![image](https://user-images.githubusercontent.com/73732585/225339928-e827973f-7b64-4ddc-b3eb-daaac0219069.png)
+
+
 Expression for S would be
 
 ![EXPRESSION FOR S (JK) drawio](https://user-images.githubusercontent.com/73732585/225340794-e696f3b0-f4fc-4a4d-a1aa-8f7b9e8b1fb8.png)
 
 K-Map for R:
+
 ![image](https://user-images.githubusercontent.com/73732585/225340106-c66f5a8b-8e8f-4272-9b26-3fbd74cbb582.png)
 
 Expression for R would be

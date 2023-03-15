@@ -41,4 +41,4 @@ For this, connect the input D of the given flip-flop(D flip-flop) to the circuit
 
 Therefore, the circuit would be:
 
-![image](https://user-images.githubusercontent.com/73732585/225331315-6902afbb-f4c8-4647-98b0-21e0880b64f1.png)
+![image](https://user-images.githubusercontent.com/73732585/225334703-4d06f81b-e508-4d29-8578-907a8051c20e.png)

@@ -1,5 +1,5 @@
 
-# JK flipflop to D flipflop
+# JK flipflop to D flipflop 
 
 **Step 1: Write the truth table of the required flip-flop**
 

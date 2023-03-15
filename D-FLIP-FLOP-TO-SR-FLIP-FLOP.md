@@ -1,3 +1,28 @@
+|**Sr.no**| **topics**                             | 
+|:--------|:-----------------------------------------------|
+1|[SR flip-flop to Jk flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#latches)| 
+2|[SR flip-flop to D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) | 
+3|[SR flip-flop to T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/counters) | 
+4|[JK flip-flop to SR flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#latches)| 
+5|[JK flip-flop to D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) | 
+6|[JK flip-flop to T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/counters) | 
+7|[D flip-flop to SR flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#latches)| 
+8|[D flip-flop to JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) | 
+9|[D flip-flop to T flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/counters) | 
+10|[T flip-flop to SR flip-flop ](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#latches)| 
+11|[T flip-flop to JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) | 
+12|[T flip-flop to D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/counters) | 
+
+
+
+
+
+
+
+
+
+
+
 **Step 1: Write the truth table of the required flip-flop**
 
 Here the required flip-flop is [SR flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#sr-set-reset-flip-flop)

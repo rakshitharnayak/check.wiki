@@ -14,7 +14,7 @@ is [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latch
 ![EXCI D drawio](https://user-images.githubusercontent.com/73732585/225324871-6a3d4739-7b29-440d-af23-033e98a17410.png)
 
 
-**step 3: The conversion table, which is a combination of truth table and excitation table**
+**Step 3: The conversion table, which is a combination of truth table and excitation table**
  
 To implement a [SR flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) from [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) is as follows
 
@@ -33,7 +33,8 @@ K-Map for D:
 
 Expression for D would be
 
-![EXPRESSION D TO SR drawio](https://user-images.githubusercontent.com/73732585/225327293-57d6a705-76dc-4580-9d43-a013ac1b2dca.png)
+![EXPRESSION D TO SR drawio](https://user-images.githubusercontent.com/73732585/225328656-38afa69d-d6ae-4335-b887-196fdbce7272.png)
+
 
 
 

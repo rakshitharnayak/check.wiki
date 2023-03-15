@@ -14,7 +14,6 @@ is [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latch
 
 ![EXCI D drawio](https://user-images.githubusercontent.com/73732585/225324871-6a3d4739-7b29-440d-af23-033e98a17410.png)
 
-
 **Step 3: The conversion table, which is a combination of the truth table and excitation table**
  
 To implement a JK flip-flop from D flip-flop is as follows
@@ -22,8 +21,7 @@ To implement a JK flip-flop from D flip-flop is as follows
 ![D TO JK drawio](https://user-images.githubusercontent.com/73732585/225331065-b788d766-98eb-469a-bf8a-14cde7f1891e.png)
 
 
-
-**Step 4: Find the Boolean expressions for the inputs of the given flip-flop **
+**Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
 
 In this case, the given flip-flop is D.
 
@@ -37,8 +35,7 @@ Expression for D would be
 
 ![EXPRESSION D TO JK drawio](https://user-images.githubusercontent.com/73732585/225332132-856a4299-c735-4788-a807-f275d07e7e9e.png)
 
-
-**Step 5: Draw the circuit for implementing SR flip-flop from D flip-flop **
+**Step 5: Draw the circuit for implementing SR flip-flop from D flip-flop**
 
 For this, connect the D input of the [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) to the circuit of the Boolean expression for D.
 

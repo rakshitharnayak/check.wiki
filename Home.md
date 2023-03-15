@@ -31,7 +31,7 @@ K-Map for J:
 
 Expression for J would be
 
-![image](https://user-images.githubusercontent.com/73732585/225263633-f300765f-75dd-47e8-8505-6fc2a354cb01.png)
+**J=S**
 
 
 Now, K-Map for K:
@@ -41,7 +41,7 @@ Now, K-Map for K:
 
 Therefore, the expression for K would be
 
-![image](https://user-images.githubusercontent.com/73732585/225263776-40cb348e-3b97-4e7c-b2bf-91180ee88c7f.png)
+**K=R**
 
 
 

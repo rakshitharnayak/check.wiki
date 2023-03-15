@@ -35,7 +35,7 @@ Expression for D would be
 
 ![EXPRESSION D TO JK drawio](https://user-images.githubusercontent.com/73732585/225332132-856a4299-c735-4788-a807-f275d07e7e9e.png)
 
-**Step 5: Draw the circuit for implementing SR flip-flop from D flip-flop**
+**Step 5: Draw the circuit for implementing JK flip-flop from D flip-flop**
 
 For this, connect the D input of the [D flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#d-flip-flop-data-flip-flop) to the circuit of the Boolean expression for D.
 

@@ -11,16 +11,16 @@ Here the required flip-flop is [SR flip-flop](https://github.com/muneeb-mbytes/d
 
 **Step 2: Write the excitation table of the given flip-flop**
 
-In this case the given [flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) is [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
+In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop)
 
 ![JK EXCITATION drawio](https://user-images.githubusercontent.com/73732585/225204781-897e0174-6869-410b-ad32-33568fbe931a.png)
 
-**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [SR flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) from [JK flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) is as follows**
+**Step 3: The conversion table, which is a combination of truth table and excitation table, to implement a [SR flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) from [JK flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#jk-flip-flop) is as follows**
 
 ![CONVERSIONTABLE drawio](https://user-images.githubusercontent.com/73732585/225205846-e7230d35-c462-4d6e-83e3-a233649ff187.png)
 
 **Step 4: Find the Boolean expressions for the inputs of the given flip-flop**
-In this case the given [flip-flop](https://en.wikipedia.org/wiki/Flip-flop_(electronics)) is JK.
+In this case the given [flip-flop](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#flip-flop) is JK.
 
 
 Therefore, write the Boolean expressions for J and K from the conversion table using K-Maps.

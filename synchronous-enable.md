@@ -31,17 +31,21 @@ If the ENABLE input is set to 0, the D latch's output is the last value of the l
 
 Circuit diagram:
 
-![image](https://user-images.githubusercontent.com/73732585/226523721-6fe17332-a93c-414f-8c27-01e06c6312f2.png)
+![D SYNCTRUTHTABLE drawio](https://user-images.githubusercontent.com/73732585/226526862-b0224a17-f284-495d-9bd6-cd0825adb7b8.png)
+
 
 Truth table:
 
-![image](https://user-images.githubusercontent.com/73732585/226523780-82220128-87bb-4a9b-ba4f-505d65909205.png)
+![D SYNC TRUTH drawio](https://user-images.githubusercontent.com/73732585/226527198-16c97d36-bb72-4cba-932d-fbc652873fa5.png)
+
 
 Working:
 
-![d case1 d_0 png](https://user-images.githubusercontent.com/73732585/225653969-c15f4210-0c39-4227-969c-9f0035156da9.png)
+![d case1 d_0 png](https://user-images.githubusercontent.com/73732585/226527393-299d6d75-786e-4c1a-a277-88185b183e4d.png)
 
-![case2 d_1](https://user-images.githubusercontent.com/73732585/225655210-4dbf4832-9c24-48f7-9647-1810543d8146.png)
+
+![case2 d_1](https://user-images.githubusercontent.com/73732585/226527477-c3a9b6c2-525f-4b63-8566-5e529e931cbc.png)
+
 
 
 Timing diagram:
@@ -74,8 +78,14 @@ Timing diagram of Jk Latch
 
 The JK latch inputs are shorted to create the T latch. The T latch’s output switches on and off when the input is set to 1 or high.When the input of T is 0 then the output will retain the same (no change).
 
+Circuit diagram:
+
+![WhatsApp Image 2023-03-21 at 10 51 17 AM](https://user-images.githubusercontent.com/73732585/226527706-aef2536c-e44c-4323-be3f-dad289f95012.jpeg)
+
+
 Truth table:
 
-![image](https://user-images.githubusercontent.com/73732585/226524651-8467db90-617c-47b5-86d3-98fc1eab8fee.png)
+![T drawio](https://user-images.githubusercontent.com/73732585/226527632-50153b51-0645-4144-aed0-81f26f6b06f0.png)
+
 
 

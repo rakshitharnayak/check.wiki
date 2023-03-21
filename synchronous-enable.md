@@ -22,11 +22,18 @@ A Gated SR Latch is a special type of SR Latch having three inputs, i.e., Set, R
 The ENABLE input of gated SR Latch enables the operation of the SET and RESET inputs.This ENABLE input connects with a switch.
 
 The Set-Reset inputs are enabled when this switch is on. Otherwise, all the changes are ignored in the set and reset inputs.
+Timing Diagram:
+
+
 
 # Gated D Latch
  
 The output of the latch is the same as the input passed to the Data input when the ENABLE input is set to 1. At that time, the latch is open, and the path is transparent from input to output.
 If the ENABLE input is set to 0, the D latch's output is the last value of the latch, i.e., independent from the input D, and the latch is closed.
+
+Block Diagram:
+
+![D SYNCblock diagram drawio](https://user-images.githubusercontent.com/73732585/226528776-354f8796-4865-4ac4-ab5d-8cd8ff47ad45.png)
 
 
 Circuit diagram:
@@ -55,6 +62,10 @@ Timing diagram:
 
 The Latches in which the output is fed back to the input is known as a J-K latch. The condition of the state under ambiguous has been eliminated in this circuit. When both the inputs J and K are HIGH the output states get toggled. It is similar to the basic S-R gate. The only difference is the feedback path application.
 
+Block Diagram:
+ 
+![JK SYNCblock diagram drawio](https://user-images.githubusercontent.com/73732585/226528518-091046d4-31a8-4d9b-aaeb-b39e8f3254c3.png)
+
 Circuit diagram:
 
 ![WhatsApp Image 2023-03-21 at 10 52 38 AM](https://user-images.githubusercontent.com/73732585/226525175-b0e2c8dc-b3fd-4ed6-a282-f5f702ab77ed.jpeg)
@@ -78,6 +89,11 @@ Timing diagram of Jk Latch
 
 The JK latch inputs are shorted to create the T latch. The T latch’s output switches on and off when the input is set to 1 or high.When the input of T is 0 then the output will retain the same (no change).
 
+Block Diagram:
+
+![t block diagram drawio](https://user-images.githubusercontent.com/73732585/226528645-9b86395f-4bd0-4eb4-a44b-adba677f5622.png)
+
+
 Circuit diagram:
 
 ![WhatsApp Image 2023-03-21 at 10 51 17 AM](https://user-images.githubusercontent.com/73732585/226527706-aef2536c-e44c-4323-be3f-dad289f95012.jpeg)
@@ -87,5 +103,6 @@ Truth table:
 
 ![T drawio](https://user-images.githubusercontent.com/73732585/226527632-50153b51-0645-4144-aed0-81f26f6b06f0.png)
 
+Timing Diagram:
 
 

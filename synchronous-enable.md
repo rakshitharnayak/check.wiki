@@ -22,3 +22,60 @@ A Gated SR Latch is a special type of SR Latch having three inputs, i.e., Set, R
 The ENABLE input of gated SR Latch enables the operation of the SET and RESET inputs.This ENABLE input connects with a switch.
 
 The Set-Reset inputs are enabled when this switch is on. Otherwise, all the changes are ignored in the set and reset inputs.
+
+# Gated D Latch
+ 
+The output of the latch is the same as the input passed to the Data input when the ENABLE input is set to 1. At that time, the latch is open, and the path is transparent from input to output.
+If the ENABLE input is set to 0, the D latch's output is the last value of the latch, i.e., independent from the input D, and the latch is closed.
+
+
+Circuit diagram:
+
+![image](https://user-images.githubusercontent.com/73732585/226523721-6fe17332-a93c-414f-8c27-01e06c6312f2.png)
+
+Truth table:
+
+![image](https://user-images.githubusercontent.com/73732585/226523780-82220128-87bb-4a9b-ba4f-505d65909205.png)
+
+Working:
+
+![d case1 d_0 png](https://user-images.githubusercontent.com/73732585/225653969-c15f4210-0c39-4227-969c-9f0035156da9.png)
+
+![case2 d_1](https://user-images.githubusercontent.com/73732585/225655210-4dbf4832-9c24-48f7-9647-1810543d8146.png)
+
+
+Timing diagram:
+
+
+# Gated J-K Latch
+
+The Latches in which the output is fed back to the input is known as a J-K latch. The condition of the state under ambiguous has been eliminated in this circuit. When both the inputs J and K are HIGH the output states get toggled. It is similar to the basic S-R gate. The only difference is the feedback path application.
+
+Circuit diagram:
+
+![WhatsApp Image 2023-03-21 at 10 52 38 AM](https://user-images.githubusercontent.com/73732585/226525175-b0e2c8dc-b3fd-4ed6-a282-f5f702ab77ed.jpeg)
+
+
+Truth table:
+
+![JK TRUTH drawio](https://user-images.githubusercontent.com/73732585/226525987-1e2eab0a-0d04-454e-8e61-53d077721a6a.png)
+
+
+Working:
+
+![jkff drawio](https://user-images.githubusercontent.com/73732585/226525233-4159a178-aa50-4b68-b083-6a8e263bfdef.png)
+
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/73732585/226526063-cfc7cb16-0154-43db-803e-879596b52422.png)
+
+Timing diagram of Jk Latch
+
+
+# Gated T latch
+
+The JK latch inputs are shorted to create the T latch. The T latch’s output switches on and off when the input is set to 1 or high.When the input of T is 0 then the output will retain the same (no change).
+
+Truth table:
+
+![image](https://user-images.githubusercontent.com/73732585/226524651-8467db90-617c-47b5-86d3-98fc1eab8fee.png)
+
+

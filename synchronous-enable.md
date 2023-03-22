@@ -1,9 +1,25 @@
+
+![types latch drawio](https://user-images.githubusercontent.com/73732585/226532351-08ded352-43e4-4aa7-a2f7-4bc6a32450e8.png)
+
+
+|**Sr.no**| **topics**                             | 
+|:--------|:-----------------------------------------------|
+1|[Latch with enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#latches)| 
+2|[Latch without enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/FlipFlop) | 
+
+
 The enable signal can be synchronous and Asynchronous as well.
 A synchronous signal is periodic in nature, its duty cycle need not always be 50%,  but typical Digital ICs nowadays try to maintain the Duty cycle as close as possible to 50 %. The main reason for this practice is the existing Half-cycle paths. If you have Rise to Fall edge or fall to rise edge paths, the duty cycle needs to be close to 50 percent. As lesser the duty cycle, lesser that time is available for that data to flow from one register to other.
 
 An asynchronous signal is not periodic in nature. It doesn't have any pattern. 
 
 Example: Keyboard
+
+|**Sr.no**| **topics**                             | 
+|:--------|:-----------------------------------------------|
+1|[Latch with Asynchronous enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/Latches,flipflops-and-counters#latches)| 
+2|[Latch with Synchronous enable](https://github.com/muneeb-mbytes/digitalDesignCourse/wiki/FlipFlop) | 
+
 
 Let's learn different types of latches with Synchronous enable 
 

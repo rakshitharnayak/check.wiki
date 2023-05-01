@@ -104,3 +104,18 @@ Integer values can be assigned to "integer" variables using the "=" assignment o
       count=10;     
 
 This assigns the value 10 to the "count" variable.
+
+
+# 'real' data type
+
+* Used to store floating-point numbers. 
+* When a real value is assigned to an integer, the real number is rounded off to the nearest integer.
+
+        real e, pi;
+        initial
+            integer x;
+            begin initial
+               e = 2.718; 
+               x = pi; // Gets value 3
+               pi = 314.159e-2;
+           end

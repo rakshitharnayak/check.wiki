@@ -60,3 +60,27 @@ reg is an unsigned number, it cannot have negative value
 
 * count value increases at the positive edge of the clock.
 * If “rst” is high, the counter is reset at the positive edge of the next clock.
+
+## 32-bit counter with asynchronous reset
+
+    
+     module simple_counter (clk, rst, count);
+     input clk, rst; 
+     output [31:0] count;
+     reg [31:0] count; 
+     always @(posedge clk or posedge rst)
+     begin 
+	 if (rst)
+		 count = 32'b0; 
+	 else 
+		 count = count + 1; 
+     end
+     endmodule
+    
+
+![image](https://user-images.githubusercontent.com/73732585/235413895-9f922c2a-e694-4ea5-aa00-e850e9a81bad.png)
+
+
+* Here reset occurs whenever “rst” goes high.
+* Does not synchronize with clock.	
+

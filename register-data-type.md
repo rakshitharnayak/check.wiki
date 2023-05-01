@@ -92,5 +92,15 @@ reg is an unsigned number, it cannot have negative value
 
 An integer is a general-purpose variable of 32-bits wide that can be used for other purposes while modeling hardware and stores integer values.
 
-     integer count;     //count is an integer value >0
+An "integer" variable is declared using the "integer" keyword, followed by the variable name
 
+     integer count;     
+
+This declares an "integer" variable named "count".
+
+Integer values can be assigned to "integer" variables using the "=" assignment operator.
+
+
+      count=10;     
+
+This assigns the value 10 to the "count" variable.

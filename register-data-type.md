@@ -87,3 +87,10 @@ reg is an unsigned number, it cannot have negative value
 ## RTL Schematic
 
 ![image](https://user-images.githubusercontent.com/73732585/235414135-2eed2a72-ace7-434e-b1d7-bd4a6499a569.png)
+
+# 'integer' data type
+
+An integer is a general-purpose variable of 32-bits wide that can be used for other purposes while modeling hardware and stores integer values.
+
+     integer count;     //count is an integer value >0
+

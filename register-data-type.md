@@ -20,9 +20,43 @@ type | explanation
 -- | --
 reg | unsigned variable of any bit size
 integer | signed 32-bit variable, used for loop counting
-time | unsigned 64-bit variable, keeps track of simulation time
 real | double-precision floating point variable
+time | unsigned 64-bit variable, keeps track of simulation time
+
 
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
+#10 is only used for simulation , they are ignored during synthesis
+
+# reg
+
+The reg variables are initialized to x at the start of the simulation
+reg is an unsigned number, it cannot have negative value
+
+    reg x,y;
+    reg [16:0] bus;
+
+
+## 32-bit counter with synchronous reset
+
+    
+     module simple_counter (clk, rst, count);
+     input clk, rst; 
+     output [31:0] count;
+     reg [31:0] count; 
+     always @(posedge clk)
+     begin 
+	 if (rst)
+		 count = 32'b0; 
+	 else 
+		 count = count + 1; 
+     end
+     endmodule
+    
+
+![image](https://user-images.githubusercontent.com/73732585/235412956-0e80dde6-3367-4d4f-8502-41d54a06366c.png)
+
+* count value increases at the positive edge of the clock.
+* If “rst” is high, the counter is reset at the positive edge of the next clock.

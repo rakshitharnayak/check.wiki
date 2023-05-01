@@ -84,3 +84,6 @@ reg is an unsigned number, it cannot have negative value
 * Here reset occurs whenever “rst” goes high.
 * Does not synchronize with clock.	
 
+## RTL Schematic
+
+![image](https://user-images.githubusercontent.com/73732585/235414135-2eed2a72-ace7-434e-b1d7-bd4a6499a569.png)

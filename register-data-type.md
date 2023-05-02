@@ -111,11 +111,42 @@ This assigns the value 10 to the "count" variable.
 * Used to store floating-point numbers. 
 * When a real value is assigned to an integer, the real number is rounded off to the nearest integer.
 
-        real e, pi;
-        initial
-            integer x;
-            begin initial
-               e = 2.718; 
-               x = pi; // Gets value 3
-               pi = 314.159e-2;
-           end
+         module real_example();
+
+         // Declare some real variables
+        real x;
+        real y;
+        real z;
+
+        // Assign values to the variables
+        initial begin
+        x = 2.5;
+        y = 1.2;
+        end
+
+       // Perform some calculations
+       always @*
+           z = x * y + 0.5;
+
+      endmodule
+
+
+      module real_example_tb();
+ 
+        // Instantiate the module under test
+        real_example dut();
+
+        // Create signals for the testbench
+        initial begin
+          // Initialize input signals
+           dut.x = 2.5;
+           dut.y = 1.2;
+
+            // Wait for some time to let the module settle
+            #10;
+
+          // Check the output signal
+           $display("z = %f", dut.z);
+       end
+
+      endmodule

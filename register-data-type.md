@@ -191,3 +191,13 @@ This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly 
              end
 
         endmodule
+
+
+**Output**
+
+        t1 =    100
+        t2 =    0
+
+
+
+# vector

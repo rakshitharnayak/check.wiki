@@ -150,3 +150,15 @@ This assigns the value 10 to the "count" variable.
        end
 
       endmodule
+
+
+
+
+In this example, real_example_tb module that instantiates the real_example module and creates signals for the testbench. Initialize the x and y inputs to the real_example module and then wait for some time to let the module settle. Then display the output z using the $display function.
+
+Output:
+
+3.500000
+
+
+This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly using the real data type.

@@ -162,3 +162,25 @@ Output:
 
 
 This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly using the real data type.
+
+
+         module time_example();
+
+             // Declare some time variables
+             time t1;
+             time t2;
+             time delay;
+  
+             // Assign values to the variables
+             initial begin
+                 t1 = 100;
+                 t2 = $time;
+             end
+
+            // Display the result
+            initial begin
+                 $display("t1 = %t", t1);
+                 $display("t2 = %t", t2);
+             end
+
+        endmodule

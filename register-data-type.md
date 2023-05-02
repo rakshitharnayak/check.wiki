@@ -164,6 +164,11 @@ Output:
 This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly using the real data type.
 
 
+# 'time' data type
+
+ The time data type is used to represent a time value. It is a 64-bit data type that represents time in units of simulation time steps. 
+
+
          module time_example();
 
              // Declare some time variables

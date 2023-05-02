@@ -168,6 +168,8 @@ This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly 
 
  The time data type is used to represent a time value. It is a 64-bit data type that represents time in units of simulation time steps. 
 
+ The system function “$time” gives the current simulation time.	
+
 
          module time_example();
 

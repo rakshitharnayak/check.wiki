@@ -201,3 +201,17 @@ This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly 
 
 
 # vector
+
+* A vector is a data type that represents a set of bits, where each bit can have a value of either 0 or 1
+
+* Vectors are declared by specifying a range [range1:range2], where range1 is always the most significant bit and range2 is the least significant bit.	
+
+      
+         // Declare variables
+        wire x,y;               // single bit variables
+        wire [7:0] sum;         //MSB is sum[7], LSB is sum[0]
+        reg [1:10] data;        //MSB is data[1], LSB is data[10]
+
+       
+
+![vector drawio](https://user-images.githubusercontent.com/73732585/235832431-53eef65e-25da-4c88-9439-3ac9afe00d01.png)

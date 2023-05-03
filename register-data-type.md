@@ -245,3 +245,55 @@ Output:
            my_vector = 1010
            my_vector[2] = 0
            my_vector = 0111
+
+
+0
+
+
+<!doctype html>
+<html>
+<head>
+<style>
+
+</style>
+<meta charset="utf-8" />
+<title>Demo -TextArea</title>
+<link rel="stylesheet" type="text/css" href="jqueryui.css">
+
+<script src="jquery.js"></script>
+<script src="jqueryui.js"></script>
+<script>
+$(document).ready(function() {
+$("#myTextArea").html(">_");
+
+setInterval(function(){
+removeAndAppendBlickWraper();
+},2000);
+
+});
+
+function removeAndAppendBlickWraper(){
+        removeAndAppendBlick(function(){
+
+                var text = $("#myTextArea").val(),
+                withCursortext =text+">_";
+                $("#myTextArea").val(withCursortext);
+
+        });
+}
+function removeAndAppendBlick(callback){
+var text = $("#myTextArea").val();
+ var witoutCursor = text.substr(0,text.lastIndexOf(">_"));
+ $("#myTextArea").val(witoutCursor);
+ setTimeout(function(){
+ callback();
+ },1500);
+
+}
+
+</script>
+</head>
+<body>
+<textarea id="myTextArea" style="background-color: black;color: green;" row="5"></textarea>
+</body>
+</html>

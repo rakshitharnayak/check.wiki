@@ -290,3 +290,15 @@ Part of a vector can be addressed and used in an expression.
     endmodule
 
 
+
+**Output:**
+
+           start = 1
+           address = 0101010101
+           read_write = 1
+           ack1 = 1
+           data1 = 01010101
+           ack2 = 1
+           data2 = 10101010
+          ack3 = 1
+          stop = 1

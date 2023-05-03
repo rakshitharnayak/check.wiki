@@ -6,7 +6,7 @@
 
 * Unlike a net that is continuously driven and cannot hold any value
 
-* Reg is a Verilog variable type and does not necessarily imply a physical register during synthesis
+
 
 
 ![registerdatatype drawio](https://user-images.githubusercontent.com/73732585/235410348-db461405-bde5-45bc-94d8-66abd10bea16.png)
@@ -30,8 +30,9 @@ time | unsigned 64-bit variable, keeps track of simulation time
 
 #10 is only used for simulation , they are ignored during synthesis
 
-# reg
+# 'reg' data type
 
+Reg is a Verilog variable type and does not necessarily imply a physical register during synthesis
 The reg variables are initialized to x at the start of the simulation
 reg is an unsigned number, it cannot have negative value
 

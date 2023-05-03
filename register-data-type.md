@@ -247,53 +247,46 @@ Output:
            my_vector = 0111
 
 
-0
+Part of a vector can be addressed and used in an expression.
+
+              module vector_slice_example3();
+
+    // Declare a 32-bit register
+    reg [31:0] my_reg;
+    reg start;
+    reg stop;
+    reg ack1;
+    reg ack2;
+    reg ack3;
+    reg read_write; 
+    reg [7:0] data1;
+    reg [7:0] data2;
+    reg [9:0] address;
+
+    initial begin
+        // Assign a binary value to the register
+        my_reg = 32'b10101010101110101010111010101011;
+        start = my_reg[31];
+        address = my_reg[30:21];
+        read_write = my_reg[20];
+        ack1 = my_reg[19];
+        data1 = my_reg[18:11];
+        ack2 = my_reg[10];
+        stop = my_reg[0];
+        data2 = my_reg[9:2]; 
+        ack3 = my_reg[1];
+                     
+        // Display the value of each slice
+        $display("start = %b", start);
+        $display("address = %b", address);
+        $display("read_write = %b", read_write);
+        $display("ack1 = %b", ack1);
+        $display("data1 = %b", data1);
+        $display("ack2 = %b", ack2);
+        $display("data2 = %b", data2);
+        $display("ack3 = %b", ack3);
+        $display("stop = %b", stop);
+    end
+endmodule
 
 
-<!doctype html>
-<html>
-<head>
-<style>
-
-</style>
-<meta charset="utf-8" />
-<title>Demo -TextArea</title>
-<link rel="stylesheet" type="text/css" href="jqueryui.css">
-
-<script src="jquery.js"></script>
-<script src="jqueryui.js"></script>
-<script>
-$(document).ready(function() {
-$("#myTextArea").html(">_");
-
-setInterval(function(){
-removeAndAppendBlickWraper();
-},2000);
-
-});
-
-function removeAndAppendBlickWraper(){
-        removeAndAppendBlick(function(){
-
-                var text = $("#myTextArea").val(),
-                withCursortext =text+">_";
-                $("#myTextArea").val(withCursortext);
-
-        });
-}
-function removeAndAppendBlick(callback){
-var text = $("#myTextArea").val();
- var witoutCursor = text.substr(0,text.lastIndexOf(">_"));
- $("#myTextArea").val(witoutCursor);
- setTimeout(function(){
- callback();
- },1500);
-
-}
-
-</script>
-</head>
-<body>
-<textarea id="myTextArea" style="background-color: black;color: green;" row="5"></textarea>
-</body>
-</html>

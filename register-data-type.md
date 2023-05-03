@@ -314,3 +314,26 @@ A multi-dimensional array is simply an array with more than one dimension.
 The syntax for declaring a multi-dimensional array is as follows:
 
 **data_type array_name [dim1][dim2]...[dimN];**
+
+
+where data_type is the data type of the elements in the array, array_name is the name of the array, and dim1, dim2, ..., dimN are the dimensions of the array. Each dimension can be specified as a constant, a parameter, or a variable
+
+**Example:**
+
+**reg [31:0] reg_bank[15:0];   //16 32-bit register**
+**integer matrix[7:0][15:0];  // integer 32-bit default**
+**reg [7:0] my_array [0:3][0:3]; // A 4x4 array of bytes**
+
+
+A memory in Verilog is a special type of multi-dimensional array that can be read and written using clocked or combinatorial logic. Memories are commonly used to model memory systems such as RAM, ROM, and cache. 
+
+The syntax for declaring a memory in Verilog is as follows:
+
+**reg [data_width-1:0] memory_name [0:address_width-1];**
+
+**Example:**
+
+**reg [7:0] my_memory [0:255]; // A 256-byte memory**
+**reg [15:0] my_memory [0:1023]; //1K 16-BIT WORDS**
+
+

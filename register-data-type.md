@@ -390,5 +390,7 @@ Parameters are constants typically used to specify the width of variables and ti
 **Example:**
 
 > **parameter HI = 25, LO = 5;**
+
 > **parameter up = 2b’00, down = 2b’01, steady = 2b’10;**
+
 > **parameter RED = 3b’100, YELLOW = 3b’010, GREEN = 3b’001;**

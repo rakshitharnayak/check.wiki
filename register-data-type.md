@@ -379,3 +379,18 @@ The syntax for declaring a memory in Verilog is as follows:
       my_memory[0] = 11
       my_memory[3] = 44
 
+# Parameter
+
+Parameters are constants typically used to specify the width of variables and time delays.
+
+**Syntax:**
+
+> **parameter identifier = constant_expression ;**
+
+**Example:**
+
+> parameter HI = 25, LO = 5; 
+
+ parameter up = 2b’00, down = 2b’01, steady = 2b’10; 
+
+ parameter RED = 3b’100, YELLOW = 3b’010, GREEN = 3b’001;

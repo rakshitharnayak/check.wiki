@@ -215,3 +215,26 @@ This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly 
        
 
 ![vector drawio](https://user-images.githubusercontent.com/73732585/235832431-53eef65e-25da-4c88-9439-3ac9afe00d01.png)
+
+               module vector_example();
+
+               // Declare a 4-bit vector signal
+                     reg [3:0] my_vector;
+
+                     initial begin
+                         // Assign a binary value to the vector
+                         my_vector = 4'b1010;
+
+                         // Display the value of the vector
+                         $display("my_vector = %b", my_vector);
+
+                        // Access individual bits of the vector
+                        $display("my_vector[2] = %b", my_vector[2]);
+
+                       // Assign a new value to a subset of the vector
+                       my_vector[1:0] = 2'b11;
+                       my_vector[3:2] = 2'b01;
+                       $display("my_vector = %b", my_vector);
+                     end
+
+                  endmodule

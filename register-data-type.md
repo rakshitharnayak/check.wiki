@@ -287,6 +287,6 @@ Part of a vector can be addressed and used in an expression.
         $display("ack3 = %b", ack3);
         $display("stop = %b", stop);
     end
-endmodule
+    endmodule
 
 

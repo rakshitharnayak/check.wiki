@@ -1,4 +1,4 @@
-Register data type
+# Register data type
 
 * A **register** is a data object that stores its value from one procedural assignment to the next. They are used only in functions and procedural blocks.
 
@@ -338,6 +338,39 @@ The syntax for declaring a memory in Verilog is as follows:
 > **reg [7:0] my_memory [0:255]; // A 256-byte memory**
 
 > **reg [15:0] my_memory [0:1023]; //1K 16-BIT WORDS**
+
+
+    module multi_dim_array_and_memory_example;
+
+        // Declare a 2x2 array of 8-bit values
+        reg [7:0] my_array [0:1][0:1];
+  
+       // Declare a 256-byte memory
+       reg [7:0] my_memory [0:255];
+  
+      // Write some values to the array and the memory
+      initial begin
+         my_array[0][0] = 8'hAA;
+         my_array[0][1] = 8'hBB;
+         my_array[1][0] = 8'hCC;
+         my_array[1][1] = 8'hDD;
+    
+         my_memory[0] = 8'h11;
+         my_memory[1] = 8'h22;
+         my_memory[2] = 8'h33;
+         my_memory[3] = 8'h44;
+      end
+  
+      // Read and display some values from the array and the memory
+     initial begin
+          $display("my_array[0][0] = %h", my_array[0][0]);
+          $display("my_array[1][1] = %h", my_array[1][1]);
+    
+          $display("my_memory[0] = %h", my_memory[0]);
+          $display("my_memory[3] = %h", my_memory[3]);
+     end
+
+     endmodule
 
 
 

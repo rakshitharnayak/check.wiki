@@ -238,3 +238,10 @@ This shows that the calculation (2.5 * 1.2 + 0.5 = 3.5) was performed correctly 
                      end
 
                   endmodule
+
+
+Output:
+
+           my_vector = 1010
+           my_vector[2] = 0
+           my_vector = 0111

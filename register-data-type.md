@@ -372,6 +372,10 @@ The syntax for declaring a memory in Verilog is as follows:
 
      endmodule
 
+**Output:**
 
-
+      my_array[0][0] = aa
+      my_array[1][1] = dd
+      my_memory[0] = 11
+      my_memory[3] = 44
 

@@ -300,5 +300,17 @@ Part of a vector can be addressed and used in an expression.
            data1 = 01010101
            ack2 = 1
            data2 = 10101010
-          ack3 = 1
-          stop = 1
+           ack3 = 1
+           stop = 1
+
+
+# Multidimensional Arrays & Memories
+
+
+Verilog supports multi-dimensional arrays and memories, which can be useful for modeling complex systems and data structures.
+
+A multi-dimensional array is simply an array with more than one dimension.
+
+The syntax for declaring a multi-dimensional array is as follows:
+
+**data_type array_name [dim1][dim2]...[dimN];**

@@ -27,7 +27,7 @@ Let's get a better understanding of how it works!!
 
 The instruction memory behaves like a combinational circuit, meaning it produces an output based solely on its inputs (the address) without the need for a clock signal. This is because the fetching of instructions doesn't involve any internal state changes or sequential logic; it's a direct mapping from addresses to instructions.
 
-# Addressing RF
+# Addressing Register File
 
 ![addressing drawio](https://github.com/rakshitharnayak/check/assets/73732585/57a284d7-b7a5-4bd6-b052-70cc2e670468)
 

@@ -32,9 +32,9 @@ The instruction memory behaves like a combinational circuit, meaning it produces
 ![addressing drawio](https://github.com/rakshitharnayak/check/assets/73732585/57a284d7-b7a5-4bd6-b052-70cc2e670468)
 
 
-**Register File:** This is an array of registers where data is stored. In your design, it allows reading two registers simultaneously and writing to one register at a time. It has three address inputs: read address 1, read address 2, and write address, each consisting of 5 bits. It also has two data outputs (read data 1 and read data 2) and one data input (write data).
+**Register File:** This is an array of registers where data is stored. It allows reading two registers simultaneously and writing to one register at a time. It has **_three address inputs: read address 1, read address 2, and write address_**, each consisting of 5 bits. It also has **_two data outputs: read data 1 and read data 2_** and there is **_one data input write data_**.
 
-**Instruction Decoding:** The instructions are 32 bits long. Specific fields within these instructions are used to determine the addresses for reading and writing to the register file. The source register (rs) is determined by bits 21 to 25, and the third register (rt) is determined by bits 16 to 20.
+**Instruction Decoding:** The instructions are 32 bits long. Specific fields within these instructions are used to determine the addresses for reading and writing to the register file. The source register (rs) is determined by bits 21 to 25, and the register rt is determined by bits 16 to 20.
 
 **ALU (Arithmetic Logic Unit):** This component performs arithmetic and logical operations on the data fetched from the register file. The ALU takes input from the register file and performs operations such as addition, subtraction, AND, OR, and comparison operations like equality and less than.
 

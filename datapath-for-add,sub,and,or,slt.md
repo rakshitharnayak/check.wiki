@@ -1,5 +1,4 @@
 
-!
 **Fetch:** Retrieve the instruction from memory using the program counter (PC) as the address.
 
 **Decode**: Interpret the instruction to determine the operation to be performed (e.g., add, subtract, AND, OR, slt) and the operands involved.

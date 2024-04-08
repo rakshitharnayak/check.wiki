@@ -132,3 +132,5 @@ Results after processing all memory addresses:
 **Hits: 3**
 
 **Misses: 13**
+
+![cache drawio](https://github.com/rakshitharnayak/check/assets/73732585/c648f010-be7e-409b-aca3-dc080a37c787)

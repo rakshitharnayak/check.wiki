@@ -135,8 +135,50 @@ Results after processing all memory addresses:
 
 ![cache drawio](https://github.com/rakshitharnayak/check/assets/73732585/c648f010-be7e-409b-aca3-dc080a37c787)
 
-code----------------------------
+### c code:
 
+``` C                                           
+#include <stdio.h>
+
+#define CACHE_SIZE 16
+
+int main() {
+    int cache[CACHE_SIZE];
+    for (int i = 0; i < CACHE_SIZE; i++) {
+        cache[i] = -1; // Initialize cache with -1 indicating empty slots
+    }
+
+    int hits = 0;
+    int misses = 0;
+    int total_accesses = 0;
+
+    // Sequence of memory addresses
+    int memory_addresses[] = {1, 4, 8, 5, 20, 17, 19, 56, 9, 11, 4, 43, 5, 6, 9, 17};
+    int num_addresses = sizeof(memory_addresses) / sizeof(memory_addresses[0]);
+
+    for (int i = 0; i < num_addresses; i++) {
+        int address = memory_addresses[i];
+        int cache_index = address % CACHE_SIZE;
+
+        if (cache[cache_index] == address) {
+            hits++;
+        } else {
+            misses++;
+            cache[cache_index] = address;
+        }
+        total_accesses++;
+    }
+
+    printf("Total accesses: %d\n", total_accesses);
+    printf("Hits: %d\n", hits);
+    printf("Misses: %d\n", misses);
+
+    return 0;
+}
+ 
+}    
+ 
+``` 
  **`When the block size increases, it improves spatial locality, meaning that if data items close to each other in memory are accessed, they are more likely to be brought into the cache together. This can lead to additional hits if subsequent accesses reference data within the same block.`**
 
 Consider
@@ -186,3 +228,63 @@ Results:
 **Hits: 6 (including additional hits due to larger block size)**
 
 **Misses: 10**
+
+### C code:
+
+``` C                                           
+#include <stdio.h>
+
+#define NUM_BLOCKS 4
+#define BLOCK_SIZE 4
+
+typedef struct {
+    int cache[NUM_BLOCKS];
+    int hits;
+    int misses;
+} DirectMappedCache;
+
+void init_cache(DirectMappedCache *cache) {
+    for (int i = 0; i < NUM_BLOCKS; i++) {
+        cache->cache[i] = -1; // Initialize cache with invalid tags
+    }
+    cache->hits = 0;
+    cache->misses = 0;
+}
+
+void access_memory(DirectMappedCache *cache, int address) {
+    int block_index = address / BLOCK_SIZE;
+    int cache_index = block_index % NUM_BLOCKS;
+
+    if (cache->cache[cache_index] == block_index) {
+        printf("Address %d: Hit\n", address);
+        cache->hits++;
+    } else {
+        printf("Address %d: Miss\n", address);
+        cache->cache[cache_index] = block_index;
+        cache->misses++;
+    }
+}
+
+int main() {
+    DirectMappedCache cache;
+    init_cache(&cache);
+
+    int memory_accesses[] = {
+        1, 4, 8, 5, 20, 17, 19, 56, 9, 11, 4, 43, 5, 6, 9, 17
+    };
+    int num_accesses = sizeof(memory_accesses) / sizeof(memory_accesses[0]);
+
+    for (int i = 0; i < num_accesses; i++) {
+        access_memory(&cache, memory_accesses[i]);
+    }
+
+    printf("\nResults:\n");
+    printf("Total accesses: %d\n", num_accesses);
+    printf("Hits: %d\n", cache.hits);
+    printf("Misses: %d\n", cache.misses);
+
+    return 0;
+}
+    
+ 
+``` 

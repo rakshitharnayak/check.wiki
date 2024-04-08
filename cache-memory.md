@@ -134,3 +134,55 @@ Results after processing all memory addresses:
 **Misses: 13**
 
 ![cache drawio](https://github.com/rakshitharnayak/check/assets/73732585/c648f010-be7e-409b-aca3-dc080a37c787)
+
+code----------------------------
+
+ **`When the block size increases, it improves spatial locality, meaning that if data items close to each other in memory are accessed, they are more likely to be brought into the cache together. This can lead to additional hits if subsequent accesses reference data within the same block.`**
+
+Consider
+
+* We have a direct-mapped cache with a block size equal to 4.
+* The cache is organized into blocks, where each block contains four cache lines.
+* When an address is accessed, it's at the block level. Tags are stored per block.
+* When a miss occurs, the entire block is fetched from main memory and stored in the cache.
+* Here's a breakdown of the sequence of memory accesses and their impact on the cache:
+
+**Address 1:** Miss, fills block 0
+
+**Address 4:** Miss, fills block 1
+
+**Address 8:** Miss, fills block 2
+
+**Address 5:** Hit (within same block as 4)
+
+**Address 20:** Miss, replaces block 1
+
+**Address 17:** Miss
+
+**Address 19:** Hit (within same block as 17)
+
+**Address 56:** Miss, replaces block 2
+
+**Address 9:** Miss, replaces block starting from 56
+
+**Address 11:** Hit (within same block as 9)
+
+**Address 4 (again):** Miss, replaces block 1
+
+**Address 43:** Miss, replaces block starting from 8
+
+**Address 5 (again):** Hit (within same block as 4)
+
+**Address 6:** Hit (within same block as 5)
+
+**Address 9 (again):** Miss, replaces block starting from 56
+
+**Address 17 (again):** Hit (within same block as 1)
+
+Results:
+
+**Total accesses: 16**
+
+**Hits: 6 (including additional hits due to larger block size)**
+
+**Misses: 10**

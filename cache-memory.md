@@ -231,6 +231,9 @@ Results:
 
 **Misses: 10**
 
+![MicrosoftTeams-image (9)](https://github.com/rakshitharnayak/check/assets/73732585/8495c47e-3ef3-494b-9b57-599c4bf25a31)
+
+
 ### C code:
 
 ``` C                                           

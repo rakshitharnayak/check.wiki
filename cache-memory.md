@@ -1,4 +1,6 @@
-The user has a memory machine. It has one layer for data storage and another layer for the cache. When the CPU needs data, it immediately checks in cache memory whether it has data or not. If data is present it results in CACHE HITS, else CACHE MISS, i.e., data is not in cache memory so it retrieves data from main memory
+# CACHE HIT AND MISS
+
+The user has a memory machine. It has one layer for data storage and another layer for the cache. When the CPU needs data, it immediately checks in cache memory whether it has data or not. If data is present it results in **CACHE HITS**, else **CACHE MIS**S, i.e., data is not in cache memory so it retrieves data from main memory
 
 **EXAMPLE:**
 
